@@ -1,0 +1,38 @@
+export const themes = ["Cristal", "Caramelos", "Neón", "Madera"];
+export const palette = [
+  "#ff3056",
+  "#13dc91",
+  "#ffbd0b",
+  "#288bff",
+  "#ab52ff",
+  "#ff7324",
+  "#12e0ef",
+  "#ff53be",
+  "#a3e529",
+  "#f9faff",
+  "#60658c",
+  "#92472b",
+  "#3850e2",
+  "#00867e",
+  "#981642",
+  "#ffbc9b",
+];
+export const symbols = "★◆●▲♥✚✿☾♦♠☀✖⬟✦■♣";
+export const names = [
+  "rojo",
+  "verde",
+  "amarillo",
+  "azul",
+  "violeta",
+  "naranja",
+  "turquesa",
+  "rosa",
+  "lima",
+  "blanco",
+  "gris",
+  "marrón",
+  "índigo",
+  "verde oscuro",
+  "granate",
+  "melocotón",
+];
